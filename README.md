@@ -34,15 +34,6 @@ A web-based library system featuring user authentication, book searching, reserv
 
 **Technologies:** PHP, MySQL, HTML, CSS and JavaScript.
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&title_color=B76E99&icon_color=B76E99&hide_border=true&bg_color=00000000)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&title_color=B76E99&hide_border=true&bg_color=00000000)
-
-</div>
 
 ## 💌 Let's Connect
 
