@@ -1,4 +1,13 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=E8B4CB&height=220&section=header&text=Hi,%20I'm%20Zoey!&fontSize=50&fontColor=75445D&desc=Computer%20Science%20Student%20%7C%20Aspiring%20Software%20Developer&descSize=16&descAlignY=65)
+
+<div align="center">
+
+# Hi, I'm Zoey! 🌷
+
+**Computer Science Student | Aspiring Software Developer**
+
+![Divider](https://capsule-render.vercel.app/api?type=rect&color=E8B4CB&height=3)
+
+</div>
 
 ## 🌷 About Me
 
@@ -37,12 +46,13 @@ A web-based library system featuring user authentication, book searching, reserv
 
 ## 💌 Let's Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-E8B4CB?style=for-the-badge&logo=linkedin&logoColor=75445D)](www.linkedin.com/in/zoey-sheridan)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-E8B4CB?style=for-the-badge&logo=linkedin&logoColor=75445D)](https://www.linkedin.com/in/zoey-sheridan/)
 
 <div align="center">
 
 *Always curious, always learning.*
 
+![Divider](https://capsule-render.vercel.app/api?type=rect&color=E8B4CB&height=3)
+
 </div>
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=E8B4CB&height=100&section=footer)
