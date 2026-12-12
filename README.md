@@ -28,6 +28,12 @@ I love challenging myself, learning new technologies and turning ideas into func
 
 ## 📂 Featured Projects
 
+### Frogapedia
+
+A fun interactive website for frog owners & enthusiasts. Allows you to research different species, learn some fun facts, as well as logging important info about your own pet, such as feeding and matainence. Currently working on this! 
+
+**Technologies:** PHP, MySQL, HTML, CSS and JavaScript.
+
 ### Library Management System
 
 A web-based library system featuring user authentication, book searching, reservations and database management.
