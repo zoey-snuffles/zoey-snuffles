@@ -43,7 +43,7 @@ A web-based library system featuring user authentication, book searching, reserv
 
 ## 💌 Let's Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-E8B4CB?style=for-the-badge&logo=linkedin&logoColor=75445D)](www.linkedin.com/in/zoey-sheridan)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-E8B4CB?style=for-the-badge&logo=linkedin&logoColor=75445D)](https://www.linkedin.com/in/zoey-sheridan/)
 
 <div align="center">
 
